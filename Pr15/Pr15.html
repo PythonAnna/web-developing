@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        background: linear-gradient(to right, #e9ca75e8, #c27e72d3);
+        color: #754c1e;
+    }
+    .highlight{
+        background: rgb(255, 239, 205);
+        border: 1px solid #C27E72;
+    }
+    .poster-frame{
+        border: 2px solid #C27E72;
+    }
+    img{
+        width: 400px;
+        height: 550px;
+    }
+    button, input, textarea{
+        color: #754c1e;
+        background: rgb(255, 239, 205);
+        border: none;
+        box-shadow: 3px 3px 3px 0px #412500;
+        margin: 5px;
+    }
+    button:active{
+        background: rgb(187, 175, 148);
+    }
+</style>
+<body>
+    <h1 id="name">Back to the future</h1>
+    <h3 id="text">Seventy-year-old schoolboy Marty McFly, from the town of Hill Valley, is friends with an eccentric scientist named Dr. Emmett Brown ("Doc").</h3>
+    <img src="p1.jpg" id="poster">
+    <div>
+        <ul id="actors"></ul>
+    </div>
+    <button id="color">Изменить цвет заголовка</button>
+    <button id="bold">Сделать заголовок жирным</button>
+    <button id="light">Подсветить описание</button>
+    <button id="style">Переключить стиль постера</button><br>
+
+    <input id="inp">
+    <button id="actor">Добавить актера</button>
+    <button id="clean">Очистить список актеров</button><br>
+
+    <textarea id="textcomm"></textarea>
+    <button id="comm">Оставить отзыв</button>
+    <div id="comments"></div><br>
+
+    <input type="number" id="grade" min="1" max="10">
+    <button id="save">Сохранить оценку</button><br>
+
+    <button id="time">Показать текущее время</button>
+    <div id="now"></div>
+    <button id="sc">Обновлять время каждую секунду</button>
+    <button id="stop">Остановить обновление времени</button><br>
+
+    <button id="treiler">Открыть трейлер через 3 секунды</button><br>
+
+    <div id="info1"></div>
+    <div id="info2"></div>
+    <button id="info">Информация о браузере</button><br>
+    <button id="size">Размер экрана</button><br>
+    <button id="imdb">Перейти на IMDb</button><br>
+    <button id="back">Назад</button><br>
+    <button id="subscribe">Хотите подписаться?</button><br>
+    <button id="user">Введите ваш ник</button>
+    <p id="nik"></p>
+    <button id="close">Закрыть страницу</button>
+
+    <script src="Pr15.js"></script>
+</body>
+</html>

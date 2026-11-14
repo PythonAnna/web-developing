@@ -1,0 +1,197 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1dbdb;
+  padding: 20px;
+  animation: pageFade 1.5s ease;
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+h1 {
+  text-align: center;
+  color: #521b1b;
+  animation: fadeIn 2s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+h2 {
+  text-align: center;
+  color: #5e2e2e;
+  font-weight: normal;
+  animation: slideDown 1s;
+}
+
+@keyframes slideDown { 
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.menu a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: black;
+  border-bottom: 2px solid transparent;
+  transition: 0.5s;
+}
+
+.menu a:visited {
+  color: rgb(0, 0, 0);
+}
+
+.menu a:hover {
+  color: blue;
+  border-bottom: 2px solid blue;
+}
+
+.menu a:active {
+  color: red;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border: 1px solid #ccc;
+}
+
+.about {
+  padding: 10px;
+  transition: 0.3s;
+  animation: moveIn 1s;
+}
+
+@keyframes moveIn {
+  from {
+    transform: translateX(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.about:hover {
+  background-color: #521b1b;
+  color: white;
+}
+
+img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  transition: 0.3s;
+  display: block;
+  margin: 10px 0;
+  border-radius: 100px;
+}
+
+img:hover {
+  transform: scale(1.1) rotate(15deg);
+}
+
+.btn-more {
+  padding: 10px 20px;
+  background-color: rgb(119, 71, 71);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.7s;
+}
+
+.btn-more:hover {
+  background-color: rgb(179, 0, 0);
+}
+
+li {
+  padding: 5px;
+  margin: 5px 0;
+  background-color: #eee;
+  transition: 0.3s;
+  animation: listFade 1s ease forwards;
+  opacity: 0;
+}
+
+@keyframes listFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+li:hover {
+  color: red;
+  transform: scale(1.02);
+}
+
+li:first-child {
+  animation-delay: 0.3s;
+  background-color: #f1dbdb;
+}
+
+li:last-child {
+  animation-delay: 1.2s;
+  border: 2px solid black;
+}
+
+li:nth-child(2n) {
+  background-color: rgb(197, 167, 167);
+}
+
+li:nth-child(2) {
+  animation-delay: 0.6s;
+}
+li:nth-child(3) {
+  animation-delay: 0.9s;
+}
+
+.btn-contact {
+  padding: 10px 20px;
+  background-color: rgb(95, 35, 35);
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.6s;
+}
+
+.btn-contact:hover {
+  background-color: darkgreen;
+  font-size: 1em;
+  animation: jump 0.5s;
+}
+
+@keyframes jump {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}

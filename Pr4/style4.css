@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(193, 235, 255);
+}
+
+h1{
+    color:rgb(0, 0, 68);
+    font-family: Arial;
+    text-align: center;
+}
+
+p{
+    color:rgb(92, 92, 92);
+    font-size: 18px;
+}
+
+img{
+    width: 300px;
+    border: 3px solid black;
+}
+
+.list{
+    color:rgb(0, 0, 68);
+}
+
+table, td, th{
+    border: 3px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+.highlight{
+    background-color: rgb(255, 255, 175);
+}
+
+.facts{
+    color: black;
+    background-color: rgb(194, 194, 194);
+    width: 400px;
+    height: 200px;
+    padding: 10px;
+    margin: 10px 5px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.5);
+}

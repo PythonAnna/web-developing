@@ -1,0 +1,185 @@
+body {
+  background: linear-gradient(to right, rgb(199, 223, 218), rgb(93, 93, 139));
+  padding-top: 5px;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  background-color: rgba(226, 209, 209, 0.795);
+  justify-content: space-around;
+  height: 30px;
+}
+
+h1,
+h2,
+h3 {
+  text-align: center;
+}
+
+.program {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.program-list {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.program-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+}
+
+.program img {
+  border-radius: 10px;
+  width: auto;
+  height: 320px;
+}
+
+.singer-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-self: center;
+}
+
+.singer-item {
+  padding: 15px;
+  width: 200px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.singer-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.ticket-list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ticket-item {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  text-align: center;
+  align-items: center;
+  gap: 10px;
+  width: 250px;
+}
+
+.ticket-item button {
+  padding: 10px 25px;
+  background-color: #851b1b;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+}
+
+.contacts {
+  display: flex;
+  gap: 30px;
+}
+
+.review {
+  display: grid;
+  grid-template-columns: 150px 1fr 120px;
+  gap: 10px;
+  padding: 20px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+}
+
+.item {
+  font-weight: bold;
+}
+
+.place {
+  text-align: center;
+}
+
+.social-list {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start;
+  flex-direction: row;
+}
+
+.social-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.social-item img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+
+.header,
+.nav,
+.program,
+.artists,
+.tickets,
+.reviews,
+.socials,
+.news,
+.footer {
+  margin-bottom: 50px;
+}
+
+.place img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.news-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.news-item {
+  padding: 15px;
+  width: 300px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.news-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}

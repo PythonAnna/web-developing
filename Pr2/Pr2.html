@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .wrapper {
+            display: flex;
+        }
+        .box1 {
+            position: fixed;
+            left: 600px;
+            background-color: #FFE8C8;
+            float: center;
+            width: 550px;
+            height: 350px;
+            margin-right: 30px;
+            border: 2px solid #A15107;
+            border-radius: 10px;
+        }
+
+        .box2 {
+            top: 400px;
+            left: 600px;
+            position: fixed;
+            background-color: #FFE8C8;
+            float: center;
+            width: 550px;
+            height: 250px;
+            margin-right: 30px;
+            border: 2px solid #A15107;
+            border-radius: 10px;
+        }
+        p{
+            font-family: sans-serif;
+            font-size: 16px;
+            color: #3E1E00;
+        }
+        input{
+            font-family: sans-serif;
+            font-size: 14px;
+            color: #3E1E00;
+            background-color: #D8C8B1;
+            border: 1px solid #C9A36E;
+        }
+        select{
+            font-family: sans-serif;
+            font-size: 14px;
+            color: #3E1E00;
+            background-color: #D8C8B1;
+            border: 1px solid #C9A36E;
+        }
+        caption{
+            font-family: sans-serif;
+            font-weight: bold;
+            color: #3E1E00;
+        }
+        table, th, td {
+            font-family: sans-serif;
+            text-align: center;
+            padding: 5px;
+            table-layout: fixed;
+            border-collapse: collapse;
+            border: 2px solid #A15107;
+            color: #3E1E00;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт бронирования билетов в кино</title>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="box1">
+            <form>
+                <p>Введите ваши контактные данные</p>
+                <input type="text" name="username" placeholder="Иванов Иван" required> 
+                <br>
+                <input type="email" name="email" placeholder="ivanov@mail.ru" required> 
+                <br>
+
+                <p>Выберите фильм и кол-во бронируемых билетов</p>
+                <select value="Матрица" required>
+                    <option>Матрица</option>
+                    <option>Интерстеллар</option>
+                    <option>Титаник</option>
+                </select> 
+
+                <input type="number" name="tickets" min="1" max="100">
+                <br>
+                
+                <p>Выберите дату и время сеанса</p>
+                <input type="date" name="date" min="2025-10-01" max="2025-10-30" required>
+                <input type="time" name="time" required>
+                <br>
+                <br>
+                <input type="submit" name="ok" value="Забронировать">
+            </form>
+        </div>
+        <div class="box2">
+            <table>
+                <thead>
+                    <caption>Афиша на октябрь 2025 года</caption>
+                    <tr>
+                    <th>Фильм</th>
+                    <th>Дата сеанса</th>
+                    <th>Время</th>
+                    <th>Кол-во билетов</th>
+                    <th>Цена</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Матрица</td>
+                        <td>01.10.2025</td>
+                        <td>18:00</td>
+                        <td>2</td>
+                        <td>800</td>
+                    </tr>
+                    <tr>
+                        <td>Интерстеллар</td>
+                        <td>02.10.2025</td>
+                        <td>20:30</td>
+                        <td>3</td>
+                        <td>1200</td>
+                    </tr>
+                    <tr>
+                        <td>Титаник</td>
+                        <td>03.10.2025</td>
+                        <td>16:00</td>
+                        <td>1</td>
+                        <td>400</td>
+                    </tr>  
+                </tbody>
+            </table>
+        </div> 
+    </div>   
+</body>
+</html>
+

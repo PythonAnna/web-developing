@@ -1,0 +1,91 @@
+h1{
+    width: 400px;
+    border: 3px solid blue;
+    padding: 5px;
+    margin: 10px 0px;
+    background-color: lightgray;
+    text-align: center;
+}
+
+.P{
+    height: 100px;
+    width: 300px;
+    border: 3px dashed greenyellow;
+    padding: 15px 10px 5px 13px;
+    margin: 10px 5px 15px 17px;
+}
+
+.Italy{
+    background-color: lightgreen;
+    border: 1px solid lightseagreen;
+}
+
+.Japanese{
+    background-color: lightcoral;
+    border: 2px dotted brown;
+}
+
+.Egipt{
+    background-color: lightcyan;
+    border: 3px double lightslategray;
+    box-sizing: border-box;
+}
+
+.Italy, .Japanese, .Egipt{
+    display: inline-block;
+    width: 200px;
+    height: 100px;
+    text-align: center;
+}
+
+.Country{
+    display: block;
+    width: 600px;
+    background-color: rgb(255, 255, 123);
+    padding: 20px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.gallery{
+    position: relative;
+}
+
+.attractions{
+    float: left;
+}
+
+img{
+    padding: 5px;
+    height: 100px;
+    width: 100px;
+}
+
+.new{
+    position: absolute;
+    top: 20px; right: 30px;
+}
+
+.contacts{
+    position: fixed;
+    bottom: 20px; right: 30px;
+}
+
+.famous{
+    clear: both;
+    position: sticky;
+}
+
+nav{
+    position: sticky;
+    top: 10px;
+    background-color: rgba(0, 0, 0, 0.158);
+    height: 30px;
+    text-align: center;
+}
+
+a{
+    color: rgb(44, 40, 40);
+    text-decoration: none;
+    margin: 20px;
+}
