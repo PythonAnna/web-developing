@@ -1,0 +1,99 @@
+body{
+    background-color: #e0f5ee;
+    color: #77573f;
+}
+
+.task-card{
+    margin: 5px;
+    margin-bottom: 10px;
+}
+
+.board-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 3px dashed #77573f;
+  margin: 5px;
+  padding-left: 10px;
+}
+
+.task-card--low{
+    background-color: rgba(102, 143, 101, 0.7);
+}
+
+.task-card--medium{
+    background-color: rgba(230, 219, 162, 0.7);
+}
+
+.task-card--high{
+    background-color: rgba(143, 101, 101, 0.7);
+}
+
+input{
+    width: 270px;
+    color: #77573f;
+}
+
+button{
+    background-color: #e0f5ee;
+    color:#77573f;
+    border: 1px solid #77573f;
+    border-radius: 5px;
+}
+
+button:hover{
+    background-color: #cde4dc;
+}
+
+button:active{
+    transform: scale(0.97);
+}
+
+select{
+    color: #77573f;
+    background-color: #e0f5ee;
+    border: 1px solid #77573f;
+    border-radius: 5px;
+}
+
+select:hover{
+    background-color: #cde4dc;
+}
+
+select:active{
+    transform: scale(0.97);
+}
+
+.drag-over{
+    background-color: #77573f34;
+}
+
+.is-dragging{
+    opacity: 0.5;
+}
+
+#edit-dialog{
+    color: #77573f;
+    background-color: #e0f5ee;
+    border: 3px dashed #77573f;
+    border-radius: 10px;
+}
+
+#edit-title{
+    width: 172px;
+}
+
+#edit-desc{
+    color: #77573f;
+    border: 1px solid #77573f;
+}
+
+.edit-dialog::backdrop{
+    background-color: #3c4e48ad;
+}
+
+@media (max-width: 900px){
+    .board-grid{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}

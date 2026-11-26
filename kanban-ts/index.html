@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="./imgs/images.png" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Kanban Task Tracker</title>
+</head>
+<body>
+    <header class="app-header">
+        <div class="container header-inner">
+            <h1>Kanban Task Tracker</h1>
+            <div class="header-actions">
+                <span id="board-stats" class="board-stats">Всего: 0 | Готово: 0%</span>
+                <button type="button" id="clear-board-btn" class="btn btn--danger">Очистить доску</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="task-creator">
+            <form id="add-task-form" class="task-form" novalidate>
+                <input type="text" id="task-title" placeholder="Что нужно делать?(минимум 3 символа)"><br>
+                <input type="text" id="task-desc" placeholder="Описание задачи(необязательно)"><br>
+                <select id="task-priority" aria-label="Приоритет">
+                    <option value="low">Низкий приоритет</option>
+                    <option value="medium" selected>Средний приоритет</option>
+                    <option value="high">Высокий приоритет</option>
+                </select>
+                <button type="submit" class="btn btn--primary">Добавить</button>
+            </form>
+            <p id="form-error" class="form-error" hidden></p>
+        </section>
+
+        <section class="board-grid">
+            <div class="board-column" data-status="todo">
+                <div class="column-header">
+                    <h2>К выполнению</h2>
+                    <span class="column-count" id="count-todo">0</span>
+                </div>
+                <div class="column-list" id="list-todo"></div>
+            </div>
+
+            <div class="board-column" data-status="in-progress">
+                <div class="column-header">
+                    <h2>В работе</h2>
+                    <span class="column-count" id="count-in-progress">0</span>
+                </div>
+                <div class="column-list" id="list-in-progress"></div>
+            </div>
+
+            <div class="board-column" data-status="done">
+                <div class="column-header">
+                    <h2>Готово</h2>
+                    <span class="column-count" id="count-done">0</span>
+                </div>
+                <div class="column-list" id="list-done"></div>
+            </div>
+        </section>
+
+        <dialog id="edit-dialog" class="edit-dialog">
+            <form id="edit-task-form" class="edit-form">
+                <h3>Редактирование задачи</h3>
+                <input type="hidden" id="edit-task-id">
+
+                <label for="edit-title">Заголовок задачи</label><br>
+                <input type="text" id="edit-title" required minlength="3" maxlength="80"><br>
+
+                <label for="edit-desc">Описание</label><br>
+                <textarea id="edit-desc" rows="3"></textarea><br>
+
+                <label for="edit-priority">Приоритет</label>
+                <select id="edit-priority">
+                    <option value="low">Низкий</option>
+                    <option value="medium">Средний</option>
+                    <option value="high">Высокий</option>
+                </select>
+
+                <div class="dialog-actions">
+                    <button type="button" id="cancel-edit-btn" class="btn btn--secondary">Отмена</button>
+                    <button type="submit" class="btn btn--primary">Сохранить</button>
+                </div>
+            </form>
+        </dialog>
+    </main>
+
+    <script type="module" src="/dist/main.js"></script>
+</body>
+</html>
