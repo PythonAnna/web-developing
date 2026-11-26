@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" href="./assets/images/icone.png" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop</title>
+</head>
+<body>
+    <header></header>
+    <main class="container main-layout">
+        <aside class="sidebar" id="filter-sidebar">
+            <h2>Фильтры</h2>
+                <form id="filter-form" class="filter-form">
+                <div class="form-group">
+                    <label for="search-input">Поиск</label>
+                    <input type="search" id="search-input" placeholder="Название товара...">
+                </div>
+                <div class="form-group">
+                    <label for="category-select">Категория</label>
+                    <select id="category-select" class="category-select">
+                        <option value="all">Все категории</option>
+                        <option value="Food">Еда и лакомства</option>
+                        <option value="Walking">Прогулки</option>
+                        <option value="Grooming">Уход</option>
+                        <option value="Housing">Домики</option>
+                        <option value="Toys">Игрушки</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="price-range">Цена до: <strong id="price-value"> 3 000 ₽</strong></label>
+                    <input type="range" id="price-range" min="100" max="3000" step="50" value="3000">
+                </div>
+                <div class="form-group form-group--checkbox">
+                    <input type="checkbox" id="stock-checkbox">
+                    <label for="stock-checkbox">Только в наличии</label>
+                </div>
+                <button type="button" id="reset-filters-btn" class="btn btn--secondary">Сбросить фильтры</button>
+            </form>
+        </aside>
+        
+        <section class="catalog-section">
+            <div class="catalog-header">
+                <span id="results-counter">Найдено товаров: 0</span>
+                <select id="sort-select" aria-label="Сортировка">
+                    <option value="default">По умолчанию</option>
+                    <option value="price-asc">Сначала дешевле</option>
+                    <option value="price-desc">Сначала дороже</option>
+                    <option value="rating-desc">По рейтингу</option>
+                </select>
+            </div>
+            <div id="catalog-grid" class="catalog-grid"></div>
+        </section>
+    </main>
+    <footer>
+        <p>Над сайтом работали студентки группы ПР-3-9-24П Захарова Кристина и Зыкова Анна, <span id="end"></span> г.</p>
+    </footer>
+    <div id="modal-root"></div>
+    <script type="module" src="./dist/main.js"></script>
+</body>
+</html>
